@@ -34,6 +34,7 @@ class TokenStore(private val context: Context) {
         else User(id, p[Keys.NAME].orEmpty(), p[Keys.USERNAME].orEmpty(), p[Keys.ROLE] ?: "kasir")
     }
 
+
     suspend fun saveSession(access: String, refresh: String, user: User) {
         context.sessionDataStore.edit {
             it[Keys.ACCESS] = access
