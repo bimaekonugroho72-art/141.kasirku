@@ -75,7 +75,7 @@ fun ProductScreen(role: String) {
             FieldDef("categoryId", "Kategori", options = categories.ifEmpty { listOf("" to "Tanpa kategori") })
         )
     }
-    val isAdmin = role == "admin" // Authorization: kasir hanya boleh melihat & mencari
+    val isAdmin = role == "admin" // Authorization: kasir boleh tambah & ubah, hapus hanya admin
     CrudScreen(
         title = "Produk",
         fields = fields,
@@ -85,8 +85,8 @@ fun ProductScreen(role: String) {
         onSave = vm::save,
         onDelete = vm::delete,
         onErrorShown = vm::clearError,
-        canCreate = isAdmin,
-        canEdit = isAdmin,
+        canCreate = true,
+        canEdit = true,
         canDelete = isAdmin
     )
 }
