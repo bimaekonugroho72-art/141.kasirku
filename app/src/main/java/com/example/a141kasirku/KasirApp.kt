@@ -17,3 +17,4 @@ class KasirApp : Application() {
         repository = KasirRepository(ApiClient.create(store), store, ReceiptStore(this))
     }
 }
+
