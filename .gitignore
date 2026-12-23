@@ -18,3 +18,5 @@ app/build/
 .gradle/
 *.keystore
 *.jks
+
+backend-kasirku/
