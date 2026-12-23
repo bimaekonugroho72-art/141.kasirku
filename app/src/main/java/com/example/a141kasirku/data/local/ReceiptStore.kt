@@ -33,5 +33,6 @@ class ReceiptStore(private val context: Context) {
         return fileOf(trx.id).also { it.writeText(text) }
     }
 
+
     fun read(id: Int): String? = fileOf(id).takeIf { it.exists() }?.readText()
 }
