@@ -23,6 +23,7 @@ data class Product(
     val categoryName: String?
 )
 
+
 data class ProductRequest(val name: String, val price: Int, val stock: Int, val categoryId: Int?)
 
 // ---------- Entitas 3: Pelanggan ----------
