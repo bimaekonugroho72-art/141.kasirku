@@ -45,6 +45,7 @@ class CashierViewModel(private val repo: KasirRepository) : ViewModel() {
         }
     }
 
+
     private suspend fun loadProducts() {
         _state.update { it.copy(loading = true) }
         repo.products(_state.value.query)
