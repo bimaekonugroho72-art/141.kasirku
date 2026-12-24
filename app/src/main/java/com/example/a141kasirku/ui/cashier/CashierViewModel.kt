@@ -32,6 +32,7 @@ data class CashierUiState(
     val itemCount: Int get() = cart.values.sum()
 }
 
+
 class CashierViewModel(private val repo: KasirRepository) : ViewModel() {
     private val _state = MutableStateFlow(CashierUiState())
     val state: StateFlow<CashierUiState> = _state.asStateFlow()
