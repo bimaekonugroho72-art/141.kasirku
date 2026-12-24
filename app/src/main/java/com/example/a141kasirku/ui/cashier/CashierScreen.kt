@@ -52,6 +52,7 @@ fun CashierScreen() {
             snackbar.showSnackbar(it)
             vm.messageShown()
         }
+
     }
 
     Scaffold(snackbarHost = { SnackbarHost(snackbar) }) { padding ->
