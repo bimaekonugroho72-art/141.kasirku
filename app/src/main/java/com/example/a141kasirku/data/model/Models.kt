@@ -65,3 +65,4 @@ data class TransactionRequest(
 
 data class TransactionUpdateRequest(val customerId: Int?, val paymentMethod: String, val note: String?)
 data class CreateTransactionResponse(val id: Int, val total: Int)
+
