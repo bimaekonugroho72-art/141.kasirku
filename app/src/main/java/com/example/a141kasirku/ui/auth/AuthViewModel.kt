@@ -19,6 +19,7 @@ sealed interface Session {
     data class In(val user: User) : Session
 }
 
+
 data class AuthUiState(val loading: Boolean = false, val error: String? = null)
 
 class AuthViewModel(private val repo: KasirRepository) : ViewModel() {
