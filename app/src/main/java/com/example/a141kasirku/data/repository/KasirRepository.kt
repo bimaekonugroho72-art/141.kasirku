@@ -44,6 +44,7 @@ class KasirRepository(
         store.saveSession(res.accessToken, res.refreshToken, res.user)
     }
 
+
     suspend fun logout() {
         // Cabut refresh token di server (jika gagal tetap logout lokal)
         try {
