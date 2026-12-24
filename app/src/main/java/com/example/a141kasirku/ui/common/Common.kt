@@ -37,6 +37,7 @@ inline fun <reified VM : ViewModel> appViewModel(crossinline create: (KasirRepos
     return viewModel(factory = viewModelFactory { initializer { create(app.repository) } })
 }
 
+
 /** Dropdown sederhana. options = daftar (value, label). */
 @Composable
 fun OptionPicker(
