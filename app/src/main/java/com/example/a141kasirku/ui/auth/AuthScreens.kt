@@ -50,6 +50,7 @@ fun LoginScreen(vm: AuthViewModel, onGoRegister: () -> Unit) {
             keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password),
             modifier = Modifier.fillMaxWidth()
         )
+
         ErrorText(ui.error)
         Button(
             onClick = { vm.login(username, password) },
