@@ -52,6 +52,7 @@ class TokenAuthenticator(
         return null
     }
 
+
     private fun responseCount(response: Response): Int {
         var count = 1
         var prior = response.priorResponse
