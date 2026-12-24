@@ -29,6 +29,7 @@ class CategoryViewModel(private val repo: KasirRepository) : CrudViewModel() {
     override suspend fun destroy(id: Int): Result<Unit> = repo.deleteCategory(id).map { }
 }
 
+
 @Composable
 fun CategoryScreen() {
     val vm = appViewModel { CategoryViewModel(it) }
